@@ -1,0 +1,19 @@
+# Compiled binaries
+rfserver
+rfs
+*.o
+
+# Test data
+storage/
+test_data/
+*.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
